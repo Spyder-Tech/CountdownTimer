@@ -1,0 +1,8 @@
+ramen
+pizza
+sushi
+hamburger
+spaghetti
+curry
+pierogi
+moussaka
